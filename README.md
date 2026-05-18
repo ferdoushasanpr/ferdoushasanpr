@@ -27,6 +27,16 @@ Full-stack e-commerce with product management, cart, checkout, and admin dashboa
 
 ---
 
+### 🍽️ Gourmet Haven — AI Restaurant Management Platform
+
+**Tech:** Next.js, Prisma ORM, PostgreSQL, Tailwind CSS | **Type:** Web App
+
+Restaurant management platform with food browsing, table reservations, admin dashboard, and an AI chatbot for menu and reservation assistance.
+🔗 GitHub Repo: [https://github.com/ferdoushasanpr/VantageTable](https://github.com/ferdoushasanpr/VantageTable)
+🔗 Live Site: [https://gourmet-haven-phi.vercel.app/](https://gourmet-haven-phi.vercel.app/)
+
+---
+
 ### 🍔 BurgerBuilder — React Burger Customization App
 
 **Tech:** ReactJS, Redux, Firebase | **Type:** Web App
@@ -63,15 +73,6 @@ A dark-themed personal finance tracker for managing multiple wallets (Bank, Cash
 
 Capture photos, pick images from the gallery, and save places with precise locations fetched via map selection or current device location. Stores all data locally using SQLite.
 🔗 [GitHub Repo](https://github.com/ferdoushasanpr/placebook)
-
----
-
-### 🧁 Food Recipe App — Flutter-Based Meal Browser
-
-**Tech:** Flutter, Dart | **Type:** Mobile App 
-
-Displays food categories, meals, and detailed recipes with ingredients, steps, and favorite filtering.
-🔗 [GitHub Repo](https://github.com/ferdoushasanpr/foodrecipeapp)
 
 ---
 
