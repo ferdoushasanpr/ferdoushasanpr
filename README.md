@@ -1,20 +1,21 @@
 # 👋 Hi, I’m Ferdous Hasan
 
-### Full-Stack & Mobile Application Developer | React, Next.js, React Native, Flutter, TypeScript
+#### Full-Stack & Mobile Application Developer | React, Next.js, React Native, Flutter, TypeScript
 
-I build modern web and mobile applications with a focus on clean architecture, practical problem-solving, and user-friendly experiences.
-
-## 🛠️ Technologies & Tools
-
-- **Frontend:** React.js, Next.js, TypeScript, Tailwind CSS
-- **Backend:** Node.js, Express.js, REST APIs
-- **Mobile:** React Native, Flutter
-- **Databases:** MongoDB, PostgreSQL, SQLite
-- **State Management:** Redux, Riverpod
+Full-Stack Developer specializing in React, Next.js, Node.js, and modern application development. I build scalable web applications and cross-platform mobile experiences, with an interest in AI-powered products.
 
 ---
 
 ## 🧩 Featured Projects
+
+###  Meena Bazar Retail Store Performance Dashboard
+**Angular 22 | ASP.NET Core | .NET 10 | SQL Server | SignalR**
+
+A full-stack retail analytics platform featuring interactive KPI dashboards, sales analytics, store and product performance insights, JWT authentication, real-time notifications, and CSV reporting.
+
+🔗 [Live Demo](https://bejewelled-tanuki-6f32cd.netlify.app/) | [GitHub Repository](https://github.com/ferdoushasanpr/Meena-Bazar-Retail-Store-Performance-Dashboard)
+
+---
 
 ### 🌟 Lumina Bazaar — MERN E-commerce Platform
 
@@ -63,15 +64,6 @@ A cross-platform social app where users share short posts (*murmurs*), follow ot
 A dark-themed personal finance tracker for managing multiple wallets (Bank, Cash, Savings), tracking income & expenses, and performing weekly financial calculations. Features persistent local storage, real-time savings calculation, and a polished dark UI built with Google Fonts.
 
 🔗 [GitHub Repo](https://github.com/ferdoushasanpr/Personal-Wallet)
-
----
-
-### 📍 PlaceBook — Flutter Location-Based Memory Saver
-
-**Tech:** Flutter, SQLite, Riverpod, Flutter Map | **Type:** Mobile App
-
-Capture photos, pick images from the gallery, and save places with precise locations fetched via map selection or current device location. Stores all data locally using SQLite.
-🔗 [GitHub Repo](https://github.com/ferdoushasanpr/placebook)
 
 ---
 
