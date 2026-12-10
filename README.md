@@ -1,17 +1,16 @@
 # 👋 Hi, I’m Ferdous Hasan
 
-🚀 **Passionate Developer | Lifelong Learner | Problem Solver**
+### Full-Stack & Mobile Application Developer | React, Next.js, React Native, Flutter, TypeScript
 
-Welcome to my GitHub profile!
-I love building software that solves real-world problems, learning new technologies, and sharing knowledge with the community.
+I build modern web and mobile applications with a focus on clean architecture, practical problem-solving, and user-friendly experiences.
 
----
+## 🛠️ Technologies & Tools
 
-## 🧑‍💻 About Me
-
-* 💼 Skilled in: **MERN Stack App Development with Next.js, React Native, Flutter App Development, and Competitive Programming**
-* 🌱 Interested in: **AI Development**
-* 🎯 Goal: **To become a versatile software engineer and explore advanced fields like AI and Cloud Security**
+- **Frontend:** React.js, Next.js, TypeScript, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Mobile:** React Native, Flutter
+- **Databases:** MongoDB, PostgreSQL, SQLite
+- **State Management:** Redux, Riverpod
 
 ---
 
