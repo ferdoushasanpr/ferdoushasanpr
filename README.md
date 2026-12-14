@@ -11,6 +11,12 @@ I build modern, scalable web and mobile applications, combining intuitive user e
 ###  Meena Bazar Retail Store Performance Dashboard
 **Angular 22 | ASP.NET Core | .NET 10 | SQL Server | SignalR**
 
+<img
+  width="40%"
+  alt="Meena Bazar Retail Store Performance Dashboard"
+  src="https://github.com/user-attachments/assets/6c482086-838a-47eb-ae05-14b7a4d46280"
+/>
+
 A full-stack retail analytics platform featuring interactive KPI dashboards, sales analytics, store and product performance insights, JWT authentication, real-time notifications, and CSV reporting.
 
 - 267 backend tests and 678 frontend tests reported passing.
