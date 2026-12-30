@@ -29,6 +29,8 @@ A full-stack retail analytics platform featuring interactive KPI dashboards, sal
 
 **Tech:** Next.js, Prisma ORM, PostgreSQL, Tailwind CSS | **Type:** Web App
 
+<img width="40%" alt="Gemini_Generated_Image_932feb779e3f0992" src="https://github.com/user-attachments/assets/8af876b7-8fcb-4d3c-9d46-d93ae661f0b0" />
+
 A restaurant management platform featuring food browsing, table reservations, an admin dashboard, and an AI chatbot for menu and reservation assistance.
 
 🔗 [GitHub Repo](https://github.com/ferdoushasanpr/VantageTable) | [Live Site](https://gourmet-haven-phi.vercel.app/)
@@ -38,6 +40,8 @@ A restaurant management platform featuring food browsing, table reservations, an
 ### 🌟 Lumina Bazaar — MERN E-commerce Platform
 
 **React.js | Node.js | Express.js | MongoDB**
+
+<img width="40%" alt="Gemini_Generated_Image_14551261db48c9ed" src="https://github.com/user-attachments/assets/4cccde88-1cd6-4d04-a8ea-d1fb3a37e8d5" />
 
 A full-stack e-commerce application featuring product management, shopping cart, checkout, and an administrative dashboard.
 
@@ -68,6 +72,8 @@ A personal finance tracker for managing multiple wallets, tracking income and ex
 ### 🍔 BurgerBuilder — React Burger Customization App
 
 **React.js | Redux | Firebase**
+
+<img width="40%" alt="Gemini_Generated_Image_1932274aeb3b3038" src="https://github.com/user-attachments/assets/181a45fc-f549-4779-990d-6edca4596857" />
 
 An interactive burger customization application featuring dynamic pricing, order management, and Firebase authentication.
 
